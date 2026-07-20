@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tic-Tac-Toe</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+  <h1>Tic-Tac-Toe</h1>
+  <p class="subtitle">Three in a row wins.</p>
+
+  <div class="mode-toggle">
+    <button id="modePvP" class="active">2 Players</button>
+    <button id="modeAI">vs AI</button>
+  </div>
+
+  <p class="status" id="status">X's turn</p>
+
+  <div class="board" id="board"></div>
+
+  <div class="scoreboard">
+    <div>
+      <div class="label">X wins</div>
+      <div class="value" id="scoreX">0</div>
+    </div>
+    <div>
+      <div class="label">Draws</div>
+      <div class="value" id="scoreD">0</div>
+    </div>
+    <div>
+      <div class="label">O wins</div>
+      <div class="value" id="scoreO">0</div>
+    </div>
+  </div>
+
+  <div class="btn-row">
+    <button type="button" class="action btn-primary" id="restartBtn">New Round</button>
+    <button type="button" class="action btn-secondary" id="resetScoresBtn">Reset Scores</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
